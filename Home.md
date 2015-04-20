@@ -9,3 +9,5 @@ The standards specify pressures, sizes of the modules. The plans describe the mo
 *  RESOURCES
 *  CREDITS
  
+There's an associated website for more public consumption:
+http://www.AcousticModularSynth.com
