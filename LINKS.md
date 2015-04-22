@@ -12,8 +12,11 @@ http://scitation.aip.org/content/aip/journal/apl/105/8/10.1063/1.4894293
 
 These acoustic lenses too:
 http://personales.upv.es/~jsanched/AHakansson_APL86_054102_05.pdf
+
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2867709/
 
 FLUIDICS! water based computation and control, which may be applicable:
+
 http://en.wikipedia.org/wiki/Hydraulic_circuit
+
 http://en.wikipedia.org/wiki/Fluidics
