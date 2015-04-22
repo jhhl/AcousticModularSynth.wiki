@@ -7,4 +7,5 @@ http://en.wikipedia.org/wiki/Water_organ
 Bart Hopkin's interesting instruments - some may be relevant!
 http://windworld.com/features/gallery/
 
-
+This acoustic transistor will come in handy:
+http://scitation.aip.org/content/aip/journal/apl/105/8/10.1063/1.4894293
