@@ -11,4 +11,4 @@ This acoustic transistor will come in handy:
 http://scitation.aip.org/content/aip/journal/apl/105/8/10.1063/1.4894293
 
 These acoustic lenses too:
-http://scitation.aip.org/content/aip/journal/apl/86/5/10.1063/1.1852719
+http://personales.upv.es/~jsanched/AHakansson_APL86_054102_05.pdf
