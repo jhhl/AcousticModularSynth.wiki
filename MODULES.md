@@ -1,5 +1,15 @@
 some modules:
 
+- POWER
+- - Bellows:
+- - - foot powered
+- - - accordeon
+- - - bag pipe
+- - Water power
+- - compressed air cylinders
+
+Power should be regulated, both at the source and on each module. 
+
 - OSCILLATORS:
 - - free reeds of various sizes. A melodica could be the keyboard.
 - - variable reed: a rolling cam on a long reed would change the pitch. That cam could be set via a control signal.
