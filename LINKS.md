@@ -4,6 +4,9 @@ http://www.phon.ucl.ac.uk/home/mark/vowels/
 Water powered organs: basically, water in a continuous stream fills an airtight tank, forcing the air out of a pipe at the top.
 http://en.wikipedia.org/wiki/Water_organ
 
+other pipe organ tech and specs:
+http://faculty.bsc.edu/jhcook/OrgHist/works/works06.htm
+
 Bart Hopkin's interesting instruments - some may be relevant!
 http://windworld.com/features/gallery/
 
