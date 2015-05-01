@@ -1,0 +1,4 @@
+Chime in (or pipe up) here:
+
+Henry Lowengard, mad scientist. http://www.jhhl.net . This project may be related to this annual list of mine:  http://www.wfmu.org/~jhhl/Best
+
