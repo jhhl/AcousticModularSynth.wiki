@@ -36,3 +36,8 @@ Air supply ->
 Return <----
 -------------------------------------------------------------------- ...
 ```
+
+## ROTATION ##
+Unlike Electrical synths, there can also be a shared and transmitted source of rotation. This rotation may be used to power a pump, drive Cam-based LFO signal shapers, run cylinders for playback of "samples", link to transmissions of various types, and who knows what else, but rotation is very useful. 
+
+Regulated rotation would be very very useful. 
