@@ -10,6 +10,9 @@ http://faculty.bsc.edu/jhcook/OrgHist/works/works06.htm
 Bart Hopkin's interesting instruments - some may be relevant!
 http://windworld.com/features/gallery/
 
+Spectrum detection via tuned reeds
+http://reliabilityweb.com/index.php/articles/part_2_machinery_health_monitoring_depends_on_accelerometers_signals/
+
 This acoustic transistor will come in handy:
 http://scitation.aip.org/content/aip/journal/apl/105/8/10.1063/1.4894293
 
