@@ -10,6 +10,9 @@ http://faculty.bsc.edu/jhcook/OrgHist/works/works06.htm
 Bart Hopkin's interesting instruments - some may be relevant!
 http://windworld.com/features/gallery/
 
+and his books!
+http://windworld.com/products-page/books-cds/
+
 Spectrum detection via tuned reeds
 http://reliabilityweb.com/index.php/articles/part_2_machinery_health_monitoring_depends_on_accelerometers_signals/
 
