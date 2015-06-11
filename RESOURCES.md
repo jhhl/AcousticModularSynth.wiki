@@ -18,6 +18,7 @@ and lots more
 #### RESERVOIRS ###
 
 #### BELLOWS ####
+http://www.coleman.com/product/bellows-foot-pump/5998A275#.VXmRoBrZV6c
 
 #### NON-ELECTRIC FANS ####
 
