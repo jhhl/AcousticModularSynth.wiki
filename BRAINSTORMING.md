@@ -15,12 +15,11 @@ Making a standardized pipe, like a latex hose, and a  standard  (3d printed?) se
 
 Of course, there's a domain: http://AcousticModularSynth.com , and as I come up with more concrete plans and implementations, that site will get more in it.
 
-The GitHub [WIKI](https://github.com/jhhl/AcousticModularSynth/wiki/) is a good place to put in comments - I've been putting in ideas and links as I bump into them . 
+This GitHub [WIKI](https://github.com/jhhl/AcousticModularSynth/wiki/) is a good place to put in comments - I've been putting in ideas and links as I bump into them . 
 
 I don't have a great name for this system yet. Nothing as nice as MIDI, AcMoSy is ugly and soviet-esque.
 
-I'm hiding the list names for now, but if you want in on the community, join up over at the GitHub. And tell your friends if you think that would help. 
-
+If you want in on the community, join up here at the GitHub. And tell your friends if you think that would help. 
 
 And if this is a big failure, it'll just remain on my 2015 imaginary sound events list.
 
