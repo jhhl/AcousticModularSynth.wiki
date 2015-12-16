@@ -24,7 +24,8 @@ http://personales.upv.es/~jsanched/AHakansson_APL86_054102_05.pdf
 
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2867709/
 
-And this tesla valve, which is really like a diode
+And this tesla valve, which is really like a diode:
+
 https://www.youtube.com/watch?v=rYlP5TEKf2w
 
 
