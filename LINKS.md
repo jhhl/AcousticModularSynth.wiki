@@ -28,6 +28,10 @@ And this tesla valve, which is really like a diode:
 
 https://www.youtube.com/watch?v=rYlP5TEKf2w
 
+and this optimized tesla valve:
+
+https://web.archive.org/web/20120118025315/http://www.senlin41.org/topology-optimization-of-tesla-type-microvalve/
+
 
 ##FLUIDICS!##
 Water based computation and control, which may be applicable:
