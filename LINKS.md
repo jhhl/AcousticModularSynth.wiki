@@ -4,6 +4,9 @@ http://www.phon.ucl.ac.uk/home/mark/vowels/
 Water powered organs: basically, water in a continuous stream fills an airtight tank, forcing the air out of a pipe at the top.
 http://en.wikipedia.org/wiki/Water_organ
 
+Whoa! Bible Regal: portable ancient organ :  I'm going for this kind of thing!
+https://www.youtube.com/watch?v=9ylmBmQILvU
+
 other pipe organ tech and specs:
 http://faculty.bsc.edu/jhcook/OrgHist/works/works06.htm
 
