@@ -45,6 +45,7 @@ http://en.wikipedia.org/wiki/Fluidics
 
 ##PEOPLE DOING SIMILAR WORK##
 
-Fran Holland: http://franholland.com
+Fran Holland:
+https://www.youtube.com/watch?v=MDTygFNhA5A
 
 Marcus Stahl: http://www.marcus-stahl-orgelbauer.com an organ builder
