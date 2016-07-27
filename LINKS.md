@@ -16,6 +16,9 @@ http://windworld.com/features/gallery/
 and his books!
 http://windworld.com/products-page/books-cds/
 
+The always amazing Martin Riches and his speaking/singing machines:
+http://martinriches.de/
+
 Spectrum detection via tuned reeds
 http://reliabilityweb.com/index.php/articles/part_2_machinery_health_monitoring_depends_on_accelerometers_signals/
 
