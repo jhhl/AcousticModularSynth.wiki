@@ -52,3 +52,9 @@ Fran Holland:
 https://www.youtube.com/watch?v=MDTygFNhA5A
 
 Marcus Stahl: http://www.marcus-stahl-orgelbauer.com an organ builder
+
+Daniel R. Wilson - has don't lots of work here, mostly using electronics for excitation:
+https://www.makermusicfestival.com/projectstandalone/post-electronic-sound-explorations/
+Also:
+https://miraculousagitations.com
+This work is great!  
