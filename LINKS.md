@@ -19,11 +19,11 @@ http://windworld.com/products-page/books-cds/
 The always amazing Martin Riches and his speaking/singing machines:
 http://martinriches.de/
 
-Spectrum detection via tuned reeds (
+Spectrum detection via tuned reeds:
 https://web.archive.org/web/20150315053528/http://reliabilityweb.com/index.php/articles/part_2_machinery_health_monitoring_depends_on_accelerometers_signals/
 Here's that Standco Tachometer:
 https://www.ebay.com/itm/224846854462
-They are stupid expensive:
+They are otherwise stupid expensive:
 https://www.coleparmer.com/p/vibrating-reed-tachometers/58352
 
 
